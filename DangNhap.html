@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đời sống sức khoẻ</title>
+    <meta name="description" content="Đăng nhập vào cộng đồng Sống Khỏe để theo dõi sức khỏe và kết nối." />
+    <link rel="stylesheet" href="CSS/main.css" />
+    <script src="JavaScript/login.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main class="login_page">
+      <div class="login_card">
+        <!-- Logo + tiêu đề -->
+        <div class="login_header">
+          <div class="login_logo">
+            <img class="logo_img" src="assets/logo.png" alt="Avatar của bạn">
+          </div>
+          <h1 class="login_title">Đăng nhập</h1>
+          <p class="login_subtitle">Chào mừng trở lại cộng đồng</p>
+        </div>
+
+        <!-- Form -->
+        <form class="form" id="loginForm" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nhap@mail.com" />
+          </div>
+
+          <div class="field">
+            <label for="password">Mật khẩu</label>
+            <div class="password-wrap">
+              <input type="password" id="password" name="password" placeholder="••••••••" />
+              <button type="button" class="toggle-pw" id="togglePw" aria-label="Hiện mật khẩu">
+                <span id="eyeIcon">👁️</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="row">
+            <label class="remember">
+              <input type="checkbox" id="remember" />
+              <span>Ghi nhớ đăng nhập</span>
+            </label>
+            <a href="#" class="link">Quên mật khẩu?</a>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            Đăng nhập <span aria-hidden="true">➜</span>
+          </button>
+        </form>
+
+        <!-- Divider -->
+        <div class="login_divider"><span>Hoặc tiếp tục với</span></div>
+
+        <!-- Đăng nhập mạng xã hội -->
+        <div class="social">
+          <button type="button" class="btn-social btn-google-login">
+            <span class="g-icon"><img class="g-icon-img" src="assets/google.png"></span> Google
+          </button>
+          <button type="button" class="btn-social btn-facebook-login">
+            <span class="fb-icon"><img class="fb-icon-img" src="assets/facebook.png"></span> Facebook
+          </button>
+        </div>
+
+        <!-- Footer -->
+        <p class="login__bottom">
+          Chưa có tài khoản? <a href="DangKy.html" class="login__bottom_link">Đăng ký ngay</a>
+        </p>
+      </div>
+    </main>
+  </body>
+</html>

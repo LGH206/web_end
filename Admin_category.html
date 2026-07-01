@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lý danh mục — Đời sống sức khoẻ</title>
+  <link rel="stylesheet" href="CSS/admin.css" />
+  <script src="JavaScript/admin_category.js" defer></script>
+  <script src="JavaScript/nav-link.js" defer></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@latest/font/lucide.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div>
+        <div class="brand">
+          <span class="brand-name">Quản trị viên</span>
+        </div>
+        <nav class="nav">
+          <a href="Admin_profile.html" class="nav-item"><i class="icon-user"></i><span>Profile</span></a>
+          <a href="Admin_dashboard.html" class="nav-item"><i class="icon-layout-dashboard"></i><span>Bảng điều khiển</span></a>
+          <a href="Admin_user.html" class="nav-item"><i class="icon-users"></i><span>Quản lý người dùng</span></a>
+          <a href="Admin_comment.html" class="nav-item"><i class="icon-message-square"></i><span>Quản lý bình luận</span></a>
+          <a href="Admin_article.html" class="nav-item"><i class="icon-file-text"></i><span>Quản lý bài viết</span></a>
+          <a href="Admin_category.html" class="nav-item active"><i class="icon-folder-tree"></i><span>Quản lý danh mục</span></a>
+        </nav>
+      </div>
+      <div class="nav nav-footer">
+        <button class="nav-item"><i class="icon-log-out"></i><span>Đăng xuất</span></button>
+      </div>
+    </aside>
+    <!-- Main -->
+    <div class="main">
+      <!-- Topbar -->
+      <header class="header">
+        <div class="site">
+          <div class="site-logo">
+            <img class="admin_icon_img" src="assets/logo.png" alt="logo"/>
+          </div>
+          <div>
+            <h3 class="site-title">Đời sống sức khoẻ</h3>
+            <p class="caption muted">Tin tức sức khoẻ hàng ngày</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <div class="search">
+            <i class="icon-search"></i>
+            <input type="text" placeholder="Tìm kiếm dữ liệu..." />
+          </div>
+          <button class="icon-btn">
+            <i class="icon-bell"></i>
+            <span class="dot"></span>
+          </button>
+          <div class="avatar-sm"></div>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-head">
+          <h1>Quản lý danh mục</h1>
+          <button class="btn btn-primary" id="btnAdd">
+            <i class="icon-plus"></i> Thêm danh mục mới
+          </button>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Tổng danh mục</span>
+          <span class="stat-value" id="totalCount">0</span>
+        </div>
+        <!-- Category grid -->
+        <section class="grid" id="categoryGrid"></section>
+        <!-- Recent activity -->
+        <section class="panel">
+          <h2>Hoạt động gần đây</h2>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Tên danh mục</th>
+                <th>Biểu tượng</th>
+                <th>Hiển thị</th>
+                <th>Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="recentBody"></tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="./category.js"></script>
+  <script src="./nav-link.js"></script>
+</body>
+</html>

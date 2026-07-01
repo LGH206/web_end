@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lý bài viết — Đời sống sức khoẻ</title>
+  <link rel="stylesheet" href="CSS/admin.css" />
+  <script src="JavaScript/admin_article.js" defer></script>
+  <script src="JavaScript/nav-link.js" defer></script>
+  <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div>
+        <div class="brand">
+          <span class="brand-name">Quản trị viên</span>
+        </div>
+        <nav class="nav">
+          <a href="Admin_profile.html" class="nav-item"><i class="icon-user"></i><span>Profile</span></a>
+          <a href="Admin_dashboard.html" class="nav-item"><i class="icon-layout-dashboard"></i><span>Bảng điều khiển</span></a>
+          <a href="Admin_user.html" class="nav-item"><i class="icon-users"></i><span>Quản lý người dùng</span></a>
+          <a href="Admin_comment.html" class="nav-item"><i class="icon-message-square"></i><span>Quản lý bình luận</span></a>
+          <a href="Admin_article.html" class="nav-item active"><i class="icon-file-text"></i><span>Quản lý bài viết</span></a>
+          <a href="Admin_category.html" class="nav-item"><i class="icon-folder-tree"></i><span>Quản lý danh mục</span></a>
+        </nav>
+      </div>
+      <div class="nav nav-footer">
+        <button class="nav-item"><i class="icon-log-out"></i><span>Đăng xuất</span></button>
+      </div>
+    </aside>
+    <!-- Main -->
+    <div class="main">
+      <!-- Topbar -->
+      <header class="header">
+        <div class="site">
+          <div class="site-logo">
+            <img class="admin_icon_img" src="assets/logo.png" alt="logo"/>
+          </div>
+          <div>
+            <h3 class="site-title">Đời sống sức khoẻ</h3>
+            <p class="caption muted">Tin tức sức khoẻ hàng ngày</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <div class="search">
+            <i class="icon-search"></i>
+            <input type="text" placeholder="Tìm kiếm dữ liệu..." />
+          </div>
+          <button class="icon-btn">
+            <i class="icon-bell"></i>
+            <span class="dot"></span>
+          </button>
+          <div class="avatar-sm"></div>
+        </div>
+      </header>
+      <!-- Content -->
+      <main class="content">
+        <div class="content-header">
+          <h2 class="page-title">Quản lý bài viết</h2>
+          <button class="btn btn-primary"><i class="icon icon-plus"></i>Thêm bài viết mới</button>
+        </div>
+        <!-- Stats -->
+        <section class="stats" id="stats"></section>
+        <!-- Table -->
+        <section class="card">
+          <header class="card-header">
+            <h3 class="card-title">Bài viết gần đây</h3>
+            <div class="card-actions">
+              <button class="icon-btn"><i class="icon icon-filter"></i></button>
+              <button class="icon-btn"><i class="icon icon-download"></i></button>
+            </div>
+          </header>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Tiêu đề bài viết</th>
+                <th>Tác giả</th>
+                <th>Ngày thêm</th>
+                <th>Nội dung tóm tắt</th>
+                <th class="t-right">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="posts"></tbody>
+          </table>
+          <footer class="card-footer">
+            <span>Hiển thị 3 trên 1.284 bài viết</span>
+            <div class="pagination" id="pagination"></div>
+          </footer>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
